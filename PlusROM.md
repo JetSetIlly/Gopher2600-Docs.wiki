@@ -3,7 +3,7 @@ peripheral that gives the Atari2600 internet connectivity. Game ROMs with PlusCa
 
 Gopher2600 will automatically determine when a PlusROM is loaded.
 
-![plusrom cartridges ask for a username](https://github.com/JetSetIlly/Gopher2600/blob/master/.screenshots/plusrom_first_installation.png)
+![plusrom cartridges ask for a username](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/plusrom_first_installation.png)
 
 The very first time you load a PlusROM cartridge you will be asked for a
 username. This username along with the automatically generated ID, will be used

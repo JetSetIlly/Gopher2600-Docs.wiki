@@ -2,7 +2,7 @@ In addition to providing the facility to play Atari 2600 games, Gopher2600 also 
 
 The screenshot below shows a typical window layout of the debugger.
 
-![typical debugger window](https://github.com/JetSetIlly/Gopher2600/blob/master/.screenshots/debugger.png)
+![typical debugger window](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/debugger.png)
 
 The menu bar at the top provides more windows, some of which are specific to certain
 cartridge mappers. For example, for cartridges with a `ARM7TDMI` an ARM

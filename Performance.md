@@ -42,7 +42,7 @@ The screenshot  below shows an example of the featured statistics. In this
 instance, this is the debugger running a 4k Atari cartridge (specifically,
 Pitfall).
 
-![stats server example charts (for the debugger)](https://github.com/JetSetIlly/Gopher2600/blob/master/.screenshots/statsserver_debug.png)
+![stats server example charts (for the debugger)](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/statsserver_debug.png)
 
 Note that this feature requires you run a suitably compiled executable. The easiest
 way to do this is to use the [[Makefile|Compilation]]

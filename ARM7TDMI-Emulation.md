@@ -9,7 +9,7 @@ currently only emulates Thumb mode_.
 The characteristics of the ARM processor can be changed via the preferences
 window. It can be opened with the `F10` [[hotkey|Hotkeys]].
 
-![ARM preferences](https://github.com/JetSetIlly/Gopher2600/blob/master/.screenshots/arm_prefs.png)
+![ARM preferences](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/arm_prefs.png)
 
 
 `Immediate ARM Execution` instructs the emulation to execute the Thumb program
