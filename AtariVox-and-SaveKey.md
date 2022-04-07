@@ -8,4 +8,8 @@ The `AtariVox` includes all the functionality of the SaveKey and also adds a voi
 
 ### Festival Installation
 
-TODO
+The [Festival Speech Synthesis System](https://www.cstr.ed.ac.uk/projects/festival/) must be installed manually by you or the administrator for your computer. The installation process depends on which operating system your computer is running.
+
+#### Debian Linux
+
+`sudo apt-get install festival`
