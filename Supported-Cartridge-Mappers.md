@@ -18,9 +18,9 @@ Gopher2600 also supports [[Supercharger]] tapes.
 * 3E+
 * DF
 * EF
+* Superbank
 * DPC+
 * CDF (including CDFJ and CDFJ+)
-* Superbank
 
 The last two formats often make use of the `ARM7TDMI` coprocessor as found in
 the `Harmony` cartridge and are fully supported by Gopher2600.
