@@ -10,6 +10,7 @@ The first group of hotkeys will work in both play mode and the debugger.
 * `Pause` Pause/Resume emulation (`F15` on some keyboard)
 * `Tab` Open the ROM selector
 * `Ctrl Tab` or `Ctrl R` will reload the current ROM
+* `Ctrl M` will mute the emulation
 
 The following only work in play mode. 
 
