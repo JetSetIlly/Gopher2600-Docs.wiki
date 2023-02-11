@@ -1,4 +1,4 @@
-## Preparing ARM Enabled Projects for Gopher2600 Debugger
+## Preparing ARM Enabled Projects for the Gopher2600 Debugger
 
 In order to debug ARM enabled Atari 2600 ROMs most effectively, the ARM code must be compiled with DWARF debugging enabled.
 
@@ -35,7 +35,7 @@ For example, using Spiceware's "Collect3" project as a reference the, "C Compile
 	
 (The only change here is the addition of the third line)
 
-In the case of the "Collect" project, this change causes the _intermediate_ ELF file to be built with debugging symbols. This ELF file is already built by the example project and is already stripped before embedding in the Atari 2600 ROM file.
+In the case of the "Collect3" project, this change causes the _intermediate_ ELF file to be built with debugging symbols. This ELF file is already built by the example project and is already stripped before embedding in the Atari 2600 ROM file.
 
 #### DPC+ Projects
 
@@ -85,6 +85,6 @@ In exceptional cases, you can specify the ELF file on the command line with the 
 
 #### A Note About Paths
 
-DWARF data does not embed the source code of your project in either a final or intermediary ELF file. It does however contain the _location_ information (or _path_ information) for the source code.
+DWARF data does not embed the source code of your project in either the final or intermediary ELF file. It does however contain the _location_ information (or _path_ information) for the source code.
 
 This means that if you move a project's location, either to another place on your computer or if you download an example project, it should be completely recompiled in order for the debugging data to be as fresh as possible.
