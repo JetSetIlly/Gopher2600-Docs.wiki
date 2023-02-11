@@ -14,7 +14,7 @@ For example, to build a project, `mygame`, the following command line will suffi
 
 The key arguments on this command line are `-g3 -gdwarf -gstrict-dwarf` and should always be present in addition to whatever other arguments your project requires.
 
-The binary file can be loaded directly into Gopher2600 either to play or to debug. The same binary can will also run on a PlusCart or UnoCart, but for distribution purposes you should strip the debugging data.
+The binary file can be loaded directly into Gopher2600 either to play or to debug. The same binary will also run on a PlusCart or UnoCart, but for distribution purposes you should strip the debugging data.
 
 `arm-none-eabi-strip mygame.bin -d -R.comment -R.ARM-attributes`
 
