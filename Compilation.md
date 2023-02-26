@@ -20,8 +20,6 @@ The provided _Makefile_ provides several build targets that may be suitable for 
 
 * `release` - This will produce a dynamically linked binary for the host platform. These binaries are release binaries.
 
-* `release_upx` - Like the release target but the binary will be compressed with the [UPX](https://github.com/upx/upx) utility (if available)
-
 * `cross_windows` - This target will produce a Windows binary from a suitably prepared Linux operating system. Preparation of the Linux operating system (meaning the availability of a cross-platform C compiler) is beyond the scope of this page and will be dealt with elsewhere.
 
 All these targets will produce binaries with Freetype font rendering enabled.
