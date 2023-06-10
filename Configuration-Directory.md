@@ -23,13 +23,15 @@ The directory may contain any of the following files and sub-directories:
 
 * `regression` - A sub-directory containing the regression database and scripts. Created and used by the `REGRESS` sub-mode.
 
-In addition to above, the configuration directory can contain the following:
-
 * `debuggerInit` - A series of terminal commands that will be run by the debugger on startup.
 
 * `patches` - Patch files for ROMs. For now, patches must be manually created and stored in this directory. In addition they are only applicable when applied via the `setupDB` file.
 
 * `setupDB` - Manually created and maintained for now, this file can be used to associate a ROM with console preparation and patch application.
+
+* `managerState` - Positioning of windows and whether they are open
+
+* `managerHotkeys` - Window activation hotkeys. These are generated automatically by the windows search feature
 
 ### For Non-release Versions
 
