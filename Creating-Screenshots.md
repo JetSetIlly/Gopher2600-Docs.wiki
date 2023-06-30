@@ -5,13 +5,24 @@ screens. The downside is of this method is that it does not reproduce the CRT ph
 effect, although other CRT effects are reproduced.
 
 The `motion` method reproduces all CRT effects including the phosphor effect and as the
-name suggests it iss quite good at capturing motion. This mode also tries to smooth flickering
+name suggests it is quite good at capturing motion. This mode also tries to smooth flickering
 screens, which is good for those types of ROMS, but it also means that it is not always
 a good choice for non-flickering displays with moving elements.
+
+The image below is an example of an image captured with the `motion` method. The game is `Wabbit`
+and in this case the `single` frame method would produce an adequate image. 
+
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_composite_Wabbit_20230529_213657.jpg)
 
 The `composite` method captures motion in a different way and is good for both non-flickering
 screens and screens with significant flicker. It is also excellent at capturing motion blur
 of moving elements.
+
+The image below is of Champ Games' Zookeeper. This game makes significant use of 30Hz flicker and
+screenshot made with the `single` frame method would be woefully inadequate. The `composite` method
+successfully creates the illusion of a single 60Hz frame.
+
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_motion_zookeeper_20200308_demo2_NTSC_20230529_214120.jpg) 
 
 ### Hotkeys ###
 
