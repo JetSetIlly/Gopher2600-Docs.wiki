@@ -62,16 +62,19 @@ Help is available with the HELP command. Help on a specific topic is available
 by specifying a keyword. The list below shows the currently defined keywords.
 The rest of the section will give a brief run down of debugger features.
 
-	[ $f000 SEI ] >> help
-        AUDIO         BALL        BREAK    CARTRIDGE        CLEAR       COPROC
-          CPU       DISASM      DISPLAY         DROP         GOTO         GREP
-         HALT         HELP       INSERT       KEYPAD         LAST         LIST
-          LOG       MEMMAP     MEMUSAGE      MISSILE       ONHALT       ONSTEP
-      ONTRACE        PANEL        PATCH         PEEK   PERIPHERAL       PLAYER
-    PLAYFIELD      PLUSROM         POKE      QUANTUM         QUIT          RAM
-        RESET       REWIND         RIOT          RUN       SCRIPT         STEP
-        STICK       SYMBOL          TIA        TRACE         TRAP           TV
-        WATCH
+
+
+    [ $f080 cld ] >> help
+            AUDIO         BALL        BREAK          BUS    CARTRIDGE        CLEAR
+       COMPARISON       COPROC          CPU       DISASM         DROP        DWARF
+             GOTO         GREP         HALT         HELP       INSERT       KEYPAD
+             LAST         LIST          LOG       MEMMAP     MEMUSAGE      MISSILE
+           ONHALT       ONSTEP      ONTRACE        PANEL        PATCH         PEEK
+       PERIPHERAL       PLAYER    PLAYFIELD      PLUSROM         POKE      QUANTUM
+             QUIT          RAM        RESET       REWIND         RIOT          RUN
+           SCRIPT         STEP        STICK         SWAP       SYMBOL          TIA
+            TRACE         TRAP           TV        WATCH
+
 	
 The debugger allows tab-completion in most situations. For example, pressing `W` followed by the `Tab` key on your keyboard, will autocomplete the `WATCH` command. This works for command arguments too. It does not currently work for filenames, or symbols. Given a choice of completions, the `Tab` key will cycle through the available options.
 
