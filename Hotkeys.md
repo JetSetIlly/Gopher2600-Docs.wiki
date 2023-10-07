@@ -9,15 +9,16 @@ The first group of hotkeys will work in both play mode and the debugger.
 * `Scroll Lock` Toggle mouse capture (`F14` on some keyboards)
 * `Pause` Pause/Resume emulation (`F15` on some keyboard)
 * `Tab` Open the ROM selector
-* `Ctrl Tab` or `Ctrl R` will reload the current ROM
-* `Ctrl M` will mute the emulation
+* `Ctrl + Tab` or `Ctrl + R` will reload the current ROM
+* `Ctrl + M` will mute the emulation
 
 The following only work in play mode. 
 
 * `Esc` Quit (unless ROM selector is open)
 * `F7` FPS Indicator
-* `Shift Left Arrow` [[Rewind|Rewinding]]
-* `Shift Right Arrow` [[Fast forward|Rewinding]]
+* `Shift + Left Arrow` [[Rewind|Rewinding]]
+* `Shift + Right Arrow` [[Fast forward|Rewinding]]
+* `Alt + <arrow keys>` will rotate the screen
 
 In the [[Debugger]] the `Esc` key has a special operation that causes the run state and the capture state of the emulation to be toggled simultaneously. This is useful when wanting to move the emulation forward and to issue user input.
 
