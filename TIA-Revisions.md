@@ -1,4 +1,4 @@
-Gopher2600 supports common revisions in the TIA chip. The details of the TIA chip and can be changed
+Gopher2600 supports common revisions in the TIA chip. The details of the TIA chip can be changed
 through the preferences window (in the VCS tab).
 
 ![TIA revisions in the preferences window](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/tia_rev_prefs.png)
