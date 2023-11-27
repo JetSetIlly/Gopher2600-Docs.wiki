@@ -47,3 +47,8 @@ Some examples:
 ### Image Dimensions ###
 
 Currently, the dimensions of the saved image will be the same as the displayed screen.
+
+
+### Limitations ###
+
+The Screenshot facility is currently only available when Gopher2600 is compiled with the OpenGL 3.2 renderer.
