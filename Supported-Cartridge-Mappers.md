@@ -9,6 +9,7 @@ Gopher2600 currently supports the following bank-switching methods, or mappers:
 * Parker Bros (E0)
 * M-Network (E7)
 * DPC
+* UA
 
 Gopher2600 also supports [[Supercharger]] tapes.
 
