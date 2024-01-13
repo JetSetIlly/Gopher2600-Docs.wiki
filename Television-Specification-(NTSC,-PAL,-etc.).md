@@ -35,7 +35,7 @@ Note that if the TV specification is explicitly stated, either via the command l
 
 In addition to the four TV specifications listed at the top of this page, Gopher2600 also recognises `PAL60`. This is in fact a synonym for `PAL` but it implies that the TV frame will be running closer to 60Hz than to 50Hz.
 
-`PAL-M` is a little bit different (see following sub-section) but in terms of the emulated television `PAL-M` and `PAL` are the same.
+`PAL-M` is a little bit different (see following sub-section) but from the end users points of view, PAL-M produces the same palette of colours as NTSC.
 
 ### Effect on the Emulated Console
 
