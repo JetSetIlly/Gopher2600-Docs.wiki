@@ -23,6 +23,8 @@ For MP3 and WAV files however, the *waveform* should be concatenated, not the
 individual MP3/WAV files themselves. A command line tool like
 [SoX](https://github.com/chirlu/sox) can be used for this.
 
+#### Mutliload values
+
 For reference, the following multiload values are used for the canonical Supercharger games from Starpath:
 
 | Game                   | Multiload Value
