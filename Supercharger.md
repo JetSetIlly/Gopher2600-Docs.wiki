@@ -23,3 +23,24 @@ For MP3 and WAV files however, the *waveform* should be concatenated, not the
 individual MP3/WAV files themselves. A command line tool like
 [SoX](https://github.com/chirlu/sox) can be used for this.
 
+For reference, the following multiload values are used for the canonical Supercharger games from Starpath:
+
+| Game                   | Multiload Value
+|------------------------|-----------------|
+| Mindmaster part 2      |         1       |
+| Mindmaster part 3      |         2       |
+| Mindmaster part 4      |         3       |
+| Dragonstomper part 2   |         4       |
+| Dragonstomper part 3   |         5       |
+| Survival Island part 2 |         6       |
+| Survival Island part 3 |         7       |
+
+Information from the table is taken from the `sctech.txt` document.
+
+To load Survival Island part 2, for example, the value 6 can be specified on the command line.
+
+```
+gopher2600 run --multiload 6 "Survival Island.mp2
+```
+
+If the loading block for the specified multiload value cannot be found, the first block on the tape will be loaded by default.
