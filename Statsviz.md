@@ -1,6 +1,6 @@
 During development of the emulator itself it is sometimes useful to monitor runtime performance, particularly memory usage, in a live environment. For this purpose, support for the [statsviz package](https://github.com/arl/statsviz) is provided. An example screenshot of the output is shown below:
 
-![image](https://github.com/JetSetIlly/Gopher2600-Docs/assets/58750902/97101b18-8515-4adb-8d71-19f49411deac)
+![image](https://raw.githubusercontent.com/JetSetIlly/Gopher2600-Docs/master/wiki_screenshots/statsviz_example.png)
 
 Rather than build support into the release binaries however, statsviz support is only available when compiled from source. Moreover, the patch file for statsviz support must be applied before hand. The patch file is in the main github repository and is called `0001-statsviz.patch`.
 
