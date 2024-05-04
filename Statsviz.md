@@ -2,11 +2,11 @@ During development of the emulator itself it is sometimes useful to monitor runt
 
 ![image](https://raw.githubusercontent.com/JetSetIlly/Gopher2600-Docs/master/wiki_screenshots/statsviz_example.png)
 
-Rather than build support into the release binaries however, statsviz support is only available when compiled from source. Moreover, the patch file for statsviz support must be applied before hand. The patch file is in the main github repository and is called `0001-statsviz.patch`.
+Rather than build support into the release binaries however, statsviz support is only available when compiled from source. Moreover, the patch file for statsviz support must be applied before compilation. The patch file is in the main github repository and is called `0001-statsviz.patch`.
 
 It is not thought that statsviz support will often be required so having to apply the patch file is not something that will affect many people. Moreover, keeping the support in an optional patch file means the emulator's bill of materials is kept small and realistic.
 
-Statsviz support was added with commit [4cc32c4](https://github.com/JetSetIlly/Gopher2600/commit/4cc32c42940d36d6a5905f7ab4e010cdce70d66a)
+Statsviz support was added to `Gopher2600` with commit [4cc32c4](https://github.com/JetSetIlly/Gopher2600/commit/4cc32c42940d36d6a5905f7ab4e010cdce70d66a)
 
 ## Applying the patch file
 
