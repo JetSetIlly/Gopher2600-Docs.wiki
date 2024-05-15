@@ -1,34 +1,36 @@
 Gopher2600 provides three screenshot modes:
 
-The `single` frame method. This is good choice for ROMs that do not have a flickering
-screens. The downside is of this method is that it does not reproduce the CRT phosphor
-effect, although other CRT effects are reproduced.
+The `single` frame method. This is good choice for ROMs with simple displays that do not have a
+flickering screens. The example below is of the game 'Wabbit'
 
-The `motion` method reproduces all CRT effects including the phosphor effect and as the
-name suggests it is quite good at capturing motion. This mode also tries to smooth flickering
-screens, which is good for those types of ROMS, but it also means that it is not always
-a good choice for non-flickering displays with moving elements.
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_single_Wabbit_20240515_112632.jpg)
 
-The image below is an example of an image captured with the `motion` method. The game is `Wabbit`
-and in this case the `single` frame method would produce an adequate image. 
+By `flicker` method on the other hand is ideal for capturing displays where parts of the screen alternate
+from frame-to-frame in a flickering pattern. The example below is of the 'Tutankham' title screen. In this display,
+the graphical letters showing the title of the game are constructed over two frames rather than one. In a live display
+the flicking happens so quickly the two frames visually merge into one. The `flicker` screenshot maintains
+that illusion.
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_composite_Wabbit_20230529_213657.jpg)
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_flicker_Tutankham-Arcade_demo_v1_NTSC_20240515_112745.jpg)
 
-The `composite` method captures motion in a different way and is good for both non-flickering
-screens and screens with significant flicker. It is also excellent at capturing motion blur
-of moving elements.
+The `flicker` method can also capture moving elements, using phosphor blur to indicate movement.
 
-The image below is of Champ Games' Zookeeper. This game makes significant use of 30Hz flicker and
-screenshot made with the `single` frame method would be woefully inadequate. The `composite` method
-successfully creates the illusion of a single 60Hz frame.
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_flicker_zookeeper_20200308_demo2_NTSC_20240515_114752.jpg)
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_motion_zookeeper_20200308_demo2_NTSC_20230529_214120.jpg) 
+A good alternative to flicker is the `composite` screenshot. This method captures flicker in a different way and is good
+for flickering ROMs that use more than two frames to create the illusion of a single image.
+
+The `composite` method is also good for capturing motion, although results vary from ROM to ROM. The example below is of 'Wabbit'.
+Compare to the screenshot taken above of the same game.
+
+![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_composite_Wabbit_20240515_112635.jpg)
+
 
 ### Hotkeys ###
 
 `F12` is used to save a `single` frame screenshot
 
-`Shift-F12` will cause a `motion` screenshot to be saved
+`Shift-F12` will cause a `flicker` screenshot to be saved
 
 `Ctrl-F12` will create a `composite` screenshot
 
@@ -41,7 +43,7 @@ unique) and the screenshot method (along with frame exposure).
 Some examples:
 
 * pix_single_Pitfall_20230529_211501.jpg
-* crt_motion_zookeeper_20200308_demo2_NTSC_20230529_211551.jpg
+* crt_flicker_zookeeper_20200308_demo2_NTSC_20230529_211551.jpg
 * crt_composite_Wabbit_20230529_211522.jpg
 
 ### Image Dimensions ###
