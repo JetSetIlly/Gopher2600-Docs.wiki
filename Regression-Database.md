@@ -81,3 +81,25 @@ Redux is a very dangerous operation and should only be used if you are absolutel
 #### Cleanup
 
 The `cleanup` sub-mode will delete any orphaned scripts from the database. You will be asked to confirm the deletion before proceeding. The `-yes` flag can be used to skip the confirmation stage.
+
+***
+
+### Redux of Playback Files
+
+As mentioned above, it is not possible to perform a `redux` on playback file entries. However, it is possible to re-record playback files such
+that errors are ignored and a new playback file created. This new playback file can then be used to replace the existing playback file.
+
+The following bash script shows a possible way to do this. But note that this is extremely dangerous. **Do not use if you don't know what you're doing**. The script is provided for reference:
+
+    #!/bin/bash
+    recording="playback_redux"`
+
+    for f in .gopher2600/regression/scripts/playback_*
+    do
+        go run gopher2600.go -fpscap=false -record -playbackIgnoreDigest=true -playbackFilename="$recording" "$f"
+        if [[ -f "$recording" ]]
+        then
+            mv "$recording" "$f"
+        fi
+    done
+
