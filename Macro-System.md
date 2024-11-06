@@ -1,5 +1,10 @@
 The Macro system is a new and experimental part of `Gopher2600`. It is likely to change in the future.
 
+Specifying a `macro` to be run must be done via the command line. For example:
+
+    gopher2600 run -macro pitfall_screenshot.macro roms/Pitfall.bin
+
+
 ### Language notes taken from the source documentation
 
 The macro language is very simple and does not implement any flow control
@@ -55,7 +60,6 @@ and trailing white space is ignored.
 The following script demonstrates a way of taking a screenshot of each room in `Pitfall`.
 
     gopher2600macro
-    1.0
 
     -- wait 30 frames for ROM initialisation
     WAIT 30
