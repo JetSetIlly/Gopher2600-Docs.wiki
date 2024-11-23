@@ -1,3 +1,25 @@
+## November 23 2024
+
+In the previous post I stated that I was putting Gopher2600 into maintenance mode. Some things have changed since then . My original intention was to only fix bugs reported by anybody who uses the emulator. I have in fact made three releases since that time, containing bug fixes and some smaller features.
+
+So while not "maintenance mode" exactly, I have been working less on the project. But recently I have been working on improving the CRT emulation. My goal for Gopher2600 is now to not only provide an accurate and robust Atari 2600 emulator but to also accurately emulate the television. After all, the television, particularly the CRT television, is an important part of the 2600 games system.
+
+I have experimented with differing bezel options to complement the already existing CRT effects. And I have very recently begun working on authentic color generation. The early results of both are very promising.
+
+![Screenshot from 2024-11-23 15-50-23](https://github.com/user-attachments/assets/962c11c5-1481-4c62-83ab-b7a62c60faf1)
+
+Screen reflections, more visible with a darker picture, help sell the illusion of the CRT glass. The reflections look far better when you can see the emulator running.
+
+![Screenshot from 2024-11-23 15-50-05](https://github.com/user-attachments/assets/58822713-4a1a-4cc2-ac29-df03d2782d8d)
+
+I've also solved a long-standing problem with regards to monitor VSYNC under X11. In fact, the whole rendering pipeline is much more robust. All in all, the future of the display for Gopher2600 is looking good. I'm now feeling much more confident in being able to produce a v1.0 of the emulator before long.
+
+I'm also considering a project name change for v1.0 because I no longer feel that the name suits the project. Gopher2600 started out partly as an experiment with Go and so emphasising the roots seemed appropriate. However, I think that time has passed and so maybe another name should be adopted.
+
+Moreover, somebody has since released a Nintendo64 emulator called [Gopher64](https://github.com/gopher64/gopher64)! Although, Gopher2600 predates Gopher64, I'm comfortable with the idea of changing the name to ensure the projects are viewed as distinct. Truth be told, I find it bizarre that there are now two separate emulators with similar names. But hey! It doesn't really matter I suppose. I might keep the name yet.
+
+## July 19 2024
+
 The current status of Gopher2600 is maintenance. I'm happy to fix specific bugs people may have but I won't be adding anything substantial. This may change in years to come but I have other projects that I want to focus on. Too many years have been wasted on this and I need to look at something else.
 
 ### **Self Reflection**
