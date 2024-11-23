@@ -14,8 +14,7 @@ Screen reflections, more visible with a darker picture, help sell the illusion o
 
 The full computationally generated NTSC palette. 
 
-![Screenshot from 2024-11-23 16-24-51](https://github.com/user-attachments/assets/2b6ea53c-de00-43a5-a837-a42f68a4346a)
-
+![Screenshot from 2024-11-23 16-26-28](https://github.com/user-attachments/assets/beeb0253-7bb4-4e5f-b82b-58029f6adc15)
 
 I've also solved a long-standing problem with regards to monitor VSYNC under X11. In fact, the whole rendering pipeline is much more robust. All in all, the future of the display for Gopher2600 is looking good. I'm now feeling much more confident in being able to produce a v1.0 of the emulator before long.
 
