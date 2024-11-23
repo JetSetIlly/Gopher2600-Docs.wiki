@@ -12,6 +12,11 @@ Screen reflections, more visible with a darker picture, help sell the illusion o
 
 ![Screenshot from 2024-11-23 15-50-05](https://github.com/user-attachments/assets/58822713-4a1a-4cc2-ac29-df03d2782d8d)
 
+The full computationally generated NTSC palette. 
+
+![Screenshot from 2024-11-23 16-24-51](https://github.com/user-attachments/assets/2b6ea53c-de00-43a5-a837-a42f68a4346a)
+
+
 I've also solved a long-standing problem with regards to monitor VSYNC under X11. In fact, the whole rendering pipeline is much more robust. All in all, the future of the display for Gopher2600 is looking good. I'm now feeling much more confident in being able to produce a v1.0 of the emulator before long.
 
 I'm also considering a project name change for v1.0 because I no longer feel that the name suits the project. Gopher2600 started out partly as an experiment with Go and so emphasising the roots seemed appropriate. However, I think that time has passed and so maybe another name should be adopted.
