@@ -12,7 +12,7 @@ Screen reflections, more visible with a darker picture, help sell the illusion o
 
 ![Screenshot from 2024-11-23 15-50-05](https://github.com/user-attachments/assets/58822713-4a1a-4cc2-ac29-df03d2782d8d)
 
-The full computationally generated NTSC palette. 
+The full computationally generated NTSC palette _(all generated colours in these screenshots are work-in-progress)_
 
 ![Screenshot from 2024-11-23 16-26-28](https://github.com/user-attachments/assets/beeb0253-7bb4-4e5f-b82b-58029f6adc15)
 
