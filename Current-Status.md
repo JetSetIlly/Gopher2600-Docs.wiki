@@ -18,6 +18,8 @@ The full computationally generated NTSC palette.
 
 I've also solved a long-standing problem with regards to monitor VSYNC under X11. In fact, the whole rendering pipeline is much more robust. All in all, the future of the display for Gopher2600 is looking good. I'm now feeling much more confident in being able to produce a v1.0 of the emulator before long.
 
+_Note that these changes are not yet pushed to the repository_
+
 I'm also considering a project name change for v1.0 because I no longer feel that the name suits the project. Gopher2600 started out partly as an experiment with Go and so emphasising the roots seemed appropriate. However, I think that time has passed and so maybe another name should be adopted.
 
 Moreover, somebody has since released a Nintendo64 emulator called [Gopher64](https://github.com/gopher64/gopher64)! Although, Gopher2600 predates Gopher64, I'm comfortable with the idea of changing the name to ensure the projects are viewed as distinct. Truth be told, I find it bizarre that there are now two separate emulators with similar names. But hey! It doesn't really matter I suppose. I might keep the name yet.
