@@ -9,7 +9,7 @@ For MacOS the location is `~/Library/Application Support/gopher2600`
 For Windows a directory called `gopher2600` will be placed in the user's `%AppData%`
 folder, either in the `Local` or `Roaming` sub-folder. For example `C:\Users\USER_NAME\AppData\Roaming\gopher2600`
 
-In all instances, the directory, sub-directory and files will be created automatically as required.
+The directory, sub-directory and most files will be created automatically as required.
 
 ### Content Details
 
