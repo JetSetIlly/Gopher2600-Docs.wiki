@@ -1,7 +1,7 @@
 Gopher2600 will look for previously saved support files in a configuration directory. The location
 of this directory depends on your operating system.
 
-On modern Linux systems, the location of the configuration directory is `.config/gopher2600`.
+On Linux type systems, the location of the configuration directory is `.config/gopher2600`.
 
 For MacOS the location is `~/Library/Application Support/gopher2600`
 (where the ~ indicates the path to your home directory).
