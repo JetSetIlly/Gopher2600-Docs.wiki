@@ -10,9 +10,9 @@ ELF projects have the most straightforward structure of all ARM enabled Atari 26
 
 For example, to build a project, `mygame`, the following command line will suffice:
 
-`arm-none-eabi-gcc -r -mlong-calls -fno-exceptions -march=armv7-m *.c -omygame.bin -O2 -Wall -g3 -gdwarf -gstrict-dwarf`
+`arm-none-eabi-gcc -r -mlong-calls -fno-exceptions -march=armv7-m *.c -omygame.bin -O2 -Wall -g3 -gdwarf-4 -gstrict-dwarf`
 
-The key arguments on this command line are `-g3 -gdwarf -gstrict-dwarf` and should always be present in addition to whatever other arguments your project requires.
+The key arguments on this command line are `-g3 -gdwarf-4 -gstrict-dwarf` and should always be present in addition to whatever other arguments your project requires.
 
 The binary file can be loaded directly into Gopher2600 either to play or to debug. The same binary will also run on a PlusCart or UnoCart, but for distribution purposes you should strip the debugging data.
 
@@ -22,13 +22,13 @@ The binary file can be loaded directly into Gopher2600 either to play or to debu
 
 Preparation of CDFJ projects follow the same principles for ELF projects. The arguments that you must give to your compiler are:
 
-`-g3 -gdwarf -gstrict-dwarf`
+`-g3 -gdwarf-4 -gstrict-dwarf`
 
 For example, using Spiceware's "Collect3" project as a reference the, "C Compiler flags" section of the `Makefile` should be changed to:
 
 	OPTIMIZATION = -Os 
 	CFLAGS = -mcpu=arm7tdmi -march=armv4t -mthumb # -mthumb-interwork
-	CFLAGS += -g3 -gdwarf -gstrict-dwarf
+	CFLAGS += -g3 -gdwarf-4 -gstrict-dwarf
 	CFLAGS += -Wall -ffunction-sections # -save-temps #-mlong-calls 
 	CFLAGS += $(OPTIMIZATION) $(INCLUDES)
 	CFLAGS += -Wl,--build-id=none
@@ -41,13 +41,13 @@ In the case of the "Collect3" project, this change causes the _intermediate_ ELF
 
 DPC+ projects are very similar to CDFJ projects. Again, the important compiler arguments are:
 
-`-g3 -gdwarf -gstrict-dwarf`
+`-g3 -gdwarf-4 -gstrict-dwarf`
 
 Using Spiceware's "Collect2" project as a reference, the "C Compiler flags" section of the `Makefile` should be changed to:
 
 	OPTIMIZATION = -Os 
 	CFLAGS = -mcpu=arm7tdmi -march=armv4t -mthumb # -mthumb-interwork
-	CFLAGS += -g3 -gdwarf -gstrict-dwarf
+	CFLAGS += -g3 -gdwarf-4 -gstrict-dwarf
 	CFLAGS += -Wall -ffunction-sections -save-temps -g -Wa,-a,-ad,-alhms=$(<:%.c=$(BIN)/%.lst) # -mlong-calls -save-temps 
 	CFLAGS += $(OPTIMIZATION) $(INCLUDES)
 
@@ -57,7 +57,7 @@ As in the case of CDFJ project, this causes the _intermediate_ ELF file to be bu
 
 #### ACE Projects
 
-ACE projects are very specialised projects and to a certain extent have been superseded by the more flexible ELF project type. None-the-less, ACE projects can also be built with DWARF data using the same principles as the project types described above. That is, invoke the C compiler with the `-g3 -gdwarf -gstrict-dwarf` arguments.
+ACE projects are very specialised projects and to a certain extent have been superseded by the more flexible ELF project type. None-the-less, ACE projects can also be built with DWARF data using the same principles as the project types described above. That is, invoke the C compiler with the `-g3 -gdwarf-4 -gstrict-dwarf` arguments.
 
 ## Loading into Gopher2600
 
