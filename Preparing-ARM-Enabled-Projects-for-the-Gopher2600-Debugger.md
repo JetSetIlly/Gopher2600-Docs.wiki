@@ -90,3 +90,21 @@ In exceptional cases, you can specify the ELF file on the command line with the 
 DWARF data does not embed the source code of your project in either the final or intermediary ELF file. It does however contain the _location_ information (or _path_ information) for the source code.
 
 This means that if you move a project's location, either to another place on your computer or if you download an example project, it should be completely recompiled in order for the debugging data to be as fresh as possible.
+
+***
+
+#### Reading DWARF information without using Gopher2600
+
+It is sometimes useful to view the DWARF information without resorting to emulation. To create a dump of the DWARF data use `readelf` tool from the toolchain you used to create the binary.
+
+`arm-none-eabi-readelf --debug-dump <elf file>`
+
+Similarly, to create a dump of the assembled instructions use the `objdump` tool from the same toolchain.
+
+`arm-none-eabi-objdump -Sdrl <elf file>`
+
+More specialist uses of `objdump` allow you to view the `location list` and `frame` information. It's unlikely you'll need to inspect this information but it was useful to me during development of the emualator.
+
+`arm-none-eabi-objdump --dwarf=loc <elf file>`
+
+`arm-none-eabi-objdump --dwarf=frames <elf file>`
