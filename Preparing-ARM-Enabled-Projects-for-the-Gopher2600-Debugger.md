@@ -2,7 +2,9 @@
 
 In order to debug ARM enabled Atari 2600 ROMs most effectively, the ARM code must be compiled with DWARF debugging enabled.
 
-This page explains the how to prepare your project for effective debugging. It is assumed that you already have a project that produces a working ROM file. It also assumes that you are using the GCC compiler. Other compilers should work so long as they produce standard DWARF data (version 2 or version 4).
+This page explains the how to prepare your project for effective debugging. It is assumed that you already have a project that produces a working ROM file. It also assumes that you are using the GCC compiler. Other compilers should work so long as they produce standard DWARF data (version 2 or version 4). 
+
+_For a full list of GCC compiler options targeting the ARM see [gcc.gnu.org](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)_
 
 #### ELF Projects
 
@@ -108,3 +110,5 @@ More specialist uses of `objdump` allow you to view the `location list` and `fra
 `arm-none-eabi-objdump --dwarf=loc <elf file>`
 
 `arm-none-eabi-objdump --dwarf=frames <elf file>`
+
+
