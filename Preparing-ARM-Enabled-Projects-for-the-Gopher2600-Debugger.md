@@ -95,7 +95,7 @@ This means that if you move a project's location, either to another place on you
 
 #### Reading DWARF information without using Gopher2600
 
-It is sometimes useful to view the DWARF information without resorting to emulation. To create a dump of the DWARF data use `readelf` tool from the toolchain you used to create the binary.
+It is sometimes useful to view the DWARF information without resorting to emulation. To create a dump of the DWARF data use the `readelf` tool from the toolchain you used to create the binary.
 
 `arm-none-eabi-readelf --debug-dump <elf file>`
 
@@ -103,7 +103,7 @@ Similarly, to create a dump of the assembled instructions use the `objdump` tool
 
 `arm-none-eabi-objdump -Sdrl <elf file>`
 
-More specialist uses of `objdump` allow you to view the `location list` and `frame` information. It's unlikely you'll need to inspect this information but it was useful to me during development of the emualator.
+More specialist uses of `objdump` allow you to view the `location list` and `frame` information. It's unlikely you'll need to inspect this information but it was useful to me during development of the emulator.
 
 `arm-none-eabi-objdump --dwarf=loc <elf file>`
 
