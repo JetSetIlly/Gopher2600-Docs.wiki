@@ -1,3 +1,5 @@
+**(There are currently no screenshots on this page because the screenshot method has changed since the page was written. I'll rewrite this page sometime soon)**
+
 Gopher2600 provides three screenshot modes:
 
 The `single` frame method. This is good choice for ROMs with simple displays that do not have a
