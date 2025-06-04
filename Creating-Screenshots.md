@@ -88,9 +88,9 @@ Using the `single frame` method on a flicker kernel can produce disappointing re
 	</tr>
 </table>
 
-You can also mistakenly create a double or triple frame screenshot for a game that does not use flicker kernel. This isn't always a bad thing however. Indeed, in many instances you probably won't notice any difference. But for games with a lot of movement a triple frame capture can produce good results.
+You can also mistakenly create a double or triple frame screenshot for a game that does not use flicker kernel. This isn't always a bad thing however. Indeed, in many instances you probably won't notice any difference. But for games with a lot of movement a triple frame capture can produce noticeable differences.
 
-The two images below demonstrate the difference in the case of the game `Wabbit`. The first image was created with the `single frame` method and the second image was created by the `triple frame` method.
+The two images below demonstrate the difference in the case of the game `Wabbit`. The first image was created with the `single frame` method and the  second image was created by the `triple frame` method.
 
 <table align="center">
 	<tr>
