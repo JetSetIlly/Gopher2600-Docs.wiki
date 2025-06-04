@@ -1,58 +1,94 @@
-**(There are currently no screenshots on this page because the screenshot method has changed since the page was written. I'll rewrite this page sometime soon)**
+Gopher2600 provides three screenshot modes. Each mode is best suited to a different type of display "kernel", although you can choose to use any mode with any type of ROM.
 
-Gopher2600 provides three screenshot modes:
+### Hotkeys
 
-The `single` frame method. This is good choice for ROMs with simple displays that do not have a
-flickering screens. The example below is of the game 'Wabbit'
+Screenshotting is available when in `play mode`. It is not available in `debugger` mode.
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_single_Wabbit_20240515_112632.jpg)
+* `F12` is used to save a `single frame` screenshot
 
-By `flicker` method on the other hand is ideal for capturing displays where parts of the screen alternate
-from frame-to-frame in a flickering pattern. The example below is of the 'Tutankham' title screen. In this display,
-the graphical letters showing the title of the game are constructed over two frames rather than one. In a live display
-the flicking happens so quickly the two frames visually merge into one. The `flicker` screenshot maintains
-that illusion.
+* `Shift-F12` will cause a `double frame` screenshot to be saved
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_flicker_Tutankham-Arcade_demo_v1_NTSC_20240515_112745.jpg)
+* `Ctrl-F12` will create a `triple frame` screenshot
 
-The `flicker` method can also capture moving elements, using phosphor blur to indicate movement.
+### Methods
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_flicker_zookeeper_20200308_demo2_NTSC_20240515_114752.jpg)
+**Single Frame**
 
-A good alternative to flicker is the `composite` screenshot. This method captures flicker in a different way and is good
-for flickering ROMs that use more than two frames to create the illusion of a single image.
+The first of the three modes is the `single frame` screenshot. As the name suggests, this is an image created from a single frame of emulation. The two examples below are all of the game `Pitfall`. The first without CRT effects enabled and the second with effects enabled
 
-The `composite` method is also good for capturing motion, although results vary from ROM to ROM. The example below is of 'Wabbit'.
-Compare to the screenshot taken above of the same game.
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/504e1e36-4433-44ec-af8a-c99ca384eb5a" height=25% width=auto>
+                </td>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/28c564e8-1e56-4200-a300-128a605b201e" height=25% width=auto>
+                </td>
+	</tr>
+</table>
 
-![](https://github.com/JetSetIlly/Gopher2600-Docs/blob/master/wiki_screenshots/crt_composite_Wabbit_20240515_112635.jpg)
+This third image is with effects enabled and with the TV bevel enabled.
 
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/59a43085-6aa1-4d8b-a8f1-42986fdff594" height=25% width=auto>
+                </td>
+        </tr>
+</table>
 
-### Hotkeys ###
+**Double Frame**
 
-`F12` is used to save a `single` frame screenshot
+The `double frame` screenshot method is good for ROMs that use a `flicker` kernel. In a flicker kernel, the TV image quickly alternates between two images  to create the impression of a single image. This can create an effective game display but it also means that special care is required when taking screenshots.
 
-`Shift-F12` will cause a `flicker` screenshot to be saved
+The images below are from the game `Zookeeper` by `Champ Games`. This game relies almost exclusively on a flicker kernel and so use of the `double frame` method is essential to get good results. A screenshot created with the `single frame` method would produce very poor results for this game.
 
-`Ctrl-F12` will create a `composite` screenshot
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/5f37127e-400b-4eae-ba6d-2730db91935e" height=25% width=auto>
+                </td>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/b9190b5f-b373-4969-9a53-6b088da8d52a" height=25% width=auto>
+                </td>
+	</tr>
+</table>
 
-### Filenames ###
+**Triple Frame**
 
-Screenshot filenames will include whether the CRT effects were enabled, the
-name of the ROM file (without extension), the date/time (to make the filename
-unique) and the screenshot method (along with frame exposure).
+The `triple frame` method is useful for the very few games that use a three-frame flicker kernel. For example, the `ChronoColour` display method invented by Andrew Davie, can be captured effectively by the `triple frame` method.
+
+The images below are from CDFJ version of Boulderdash, created by Davie.
+
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/062500d5-4b2d-447b-9381-dc0ac4222ca8" height=25% width=auto>
+                </td>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/c6d613b1-fd52-4ddb-9014-8da254634073" height=25% width=auto>
+                </td>
+	</tr>
+</table>
+
+### Filenames
+
+Screenshot filenames will include whether the CRT effects were enabled, the name of the ROM file (without extension), the date/time (to make the filename unique) and the screenshot method.
 
 Some examples:
 
-* pix_single_Pitfall_20230529_211501.jpg
-* crt_flicker_zookeeper_20200308_demo2_NTSC_20230529_211551.jpg
-* crt_composite_Wabbit_20230529_211522.jpg
-
-### Image Dimensions ###
-
-Currently, the dimensions of the saved image will be the same as the displayed screen.
+* scrshot_Pitfall_20250604_142634_single.jpg
+* scrshot_zookeeper_20200308_demo2_NTSC_20250604_143331_double.jpg
+* scrshot_Wabbit_20250604_143419_triple.jpg
 
 
-### Limitations ###
+### Image Dimensions
+
+The dimensions of the saved image will be the same as the emulator window.
+
+
+### Limitations
 
 The Screenshot facility is currently only available when Gopher2600 is compiled with the OpenGL 3.2 renderer.
+
+To help make sure the quality of the screenshot is good, the amount of RF Noise is reduced to zero for the duration of the screenshotting process. You may therefore see the TV image change slightly during that brief period. Similarly, the play screen overlay is also omitted from screenshots.
