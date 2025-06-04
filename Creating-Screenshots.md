@@ -43,7 +43,7 @@ This third image is with effects enabled and with the TV bevel enabled.
 
 The `double frame` screenshot method is good for ROMs that use a `flicker` kernel. In a flicker kernel, the TV image quickly alternates between two images  to create the impression of a single image. This can create an effective game display but it also means that special care is required when taking screenshots.
 
-The images below are from the game `Zookeeper` by `Champ Games`. This game relies almost exclusively on a flicker kernel and so use of the `double frame` method is essential to get good results. A screenshot created with the `single frame` method would produce very poor results for this game.
+The images below are from the game `Zookeeper` by `Champ Games`. This game relies almost exclusively on a flicker kernel and so use of the `double frame` method is essential to get good results. A screenshot created with the `single frame` method would produce relatively poor results for this game.
 
 <table align="center">
 	<tr>
@@ -87,8 +87,6 @@ Using the `single frame` method on a flicker kernel can produce disappointing re
                 </td>
 	</tr>
 </table>
-
-Both examples still look good but I'm sure we can agree that the double and triple frame captures are even better.
 
 You can also mistakenly create a double or triple frame screenshot for a game that does not use flicker kernel. This isn't always a bad thing however. Indeed, in many instances you probably won't notice any difference. But for games with a lot of movement a triple frame capture can produce good results.
 
