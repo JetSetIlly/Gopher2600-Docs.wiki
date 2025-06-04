@@ -106,7 +106,7 @@ The two images below demonstrate the difference in the case of the game `Wabbit`
 
 ### Filenames
 
-Screenshot filenames will include whether the CRT effects were enabled, the name of the ROM file (without extension), the date/time (to make the filename unique) and the screenshot method.
+Screenshot filenames will include whether the name of the ROM file (without extension), the date/time (to make the filename unique) and the screenshot method.
 
 Some examples:
 
