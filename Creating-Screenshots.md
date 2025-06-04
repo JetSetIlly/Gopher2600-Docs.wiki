@@ -12,6 +12,8 @@ Screenshotting is available when in `play mode`. It is not available in `debugge
 
 ### Methods
 
+_To view the following example images at a larger size, right-click on the image and select "Open In New Tab"_
+
 **Single Frame**
 
 The first of the three modes is the `single frame` screenshot. As the name suggests, this is an image created from a single frame of emulation. The two examples below are all of the game `Pitfall`. The first without CRT effects enabled and the second with effects enabled
@@ -70,6 +72,39 @@ The images below are from CDFJ version of Boulderdash, created by Davie.
                 </td>
 	</tr>
 </table>
+
+### Using the Wrong Method
+
+Using the `single frame` method on a flicker kernel can produce disappointing results. To illustrate the importance of using the "correct" method, the two images below are of `Zookeeper` and `Boulderdash` created with the `single frame` method. 
+
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/948e133a-6f70-4006-9221-722ee4247eb9" height=25% width=auto>
+                </td>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/da743182-e863-489f-85a5-9c9fa3993b27" height=25% width=auto>
+                </td>
+	</tr>
+</table>
+
+Both examples still look good but I'm sure we can agree that the double and triple frame captures are even better.
+
+You can also mistakenly create a double or triple frame screenshot for a game that does not use flicker kernel. This isn't always a bad thing however. Indeed, in many instances you probably won't notice any difference. But for games with a lot of movement a triple frame capture can produce good results.
+
+The two images below demonstrate the difference in the case of the game `Wabbit`. The first image was created with the `single frame` method and the second image was created by the `triple frame` method.
+
+<table align="center">
+	<tr>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/6dc6d93f-5722-4f1e-ae8e-b2d11e57b090" height=25% width=auto>
+                </td>
+		<td align="center">
+                    <img src="https://github.com/user-attachments/assets/f24a5fb5-54e9-4e67-ba96-6ddcce755998" height=25% width=auto>
+                </td>
+	</tr>
+</table>
+
 
 ### Filenames
 
