@@ -125,7 +125,7 @@ The VCS panel is controlled through the function keys of the keyboard.
 * `F1` Select
 * `F2` Reset
 * `F3` Colour Toggle
-* `F4` Player 0 Pro Toggle
-* `F5` Player 1 Pro Toggle
+* `F4` Player 0 Difficulty Toggle
+* `F5` Player 1 Difficulty Toggle
 
 If using a hardware game controller with a `start` button (such as an XBox360 controller) then that button will act as a `Reset` switch.
