@@ -104,7 +104,9 @@ The two images below demonstrate the difference in the case of the game `Wabbit`
 </table>
 
 
-### Filenames
+### Files
+
+#### Filenames
 
 Screenshot filenames will include whether the name of the ROM file (without extension), the date/time (to make the filename unique) and the screenshot method.
 
@@ -114,8 +116,11 @@ Some examples:
 * scrshot_zookeeper_20200308_demo2_NTSC_20250604_143331_double.jpg
 * scrshot_Wabbit_20250604_143419_triple.jpg
 
+#### Location
 
-### Image Dimensions
+The screenshot files will be saved in the current working directory. This will be different depending on how you launch the emulator but for example, launching from a desktop icon will mean the screenshots will appear on your desktop. 
+
+#### Image Dimensions
 
 The dimensions of the saved image will be the same as the emulator window.
 
@@ -124,4 +129,4 @@ The dimensions of the saved image will be the same as the emulator window.
 
 The Screenshot facility is currently only available when Gopher2600 is compiled with the OpenGL 3.2 renderer.
 
-To help make sure the quality of the screenshot is good, the amount of RF Noise is reduced to zero for the duration of the screenshotting process. You may therefore see the TV image change slightly during that brief period. Similarly, the play screen overlay is also omitted from screenshots.
+To help make sure the quality of the screenshot is good, the amount of RF Noise is reduced to zero for the duration of the screenshotting process. You may therefore see the TV image change slightly during that brief period. Similarly, the play screen overlay is omitted from screenshots and may flicker slightly.
