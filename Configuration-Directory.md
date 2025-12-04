@@ -21,7 +21,9 @@ The directory may contain any of the following files and sub-directories:
 
 * `savekey` - Data saved to an attached Savekey peripheral will be read from and stored in this file. Created when a ROM using the Savekey is first inserted.
 
-* `fa2_nvram` - A sub-directory containing RAM dumps from FA2 ROMs.
+* `fa2_nvram` - A sub-directory containing NV RAM dumps from FA2 ROMs.
+
+* `elf_nvram` - Similar to fa2_nvram, a sub-direction containing NV RAM dumps for ELF cartridges.
 
 * `regression` - A sub-directory containing the regression database and scripts. Created and used by the `REGRESS` sub-mode.
 
